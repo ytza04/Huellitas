@@ -1,0 +1,3 @@
+<a href="../animal.php?id=<?= $a['id_animal'] ?>">
+<button class="btn">Ver</button>
+</a>
