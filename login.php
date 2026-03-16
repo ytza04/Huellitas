@@ -37,7 +37,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   <div class="auth-panel-left">
     <div class="auth-panel-left-inner">
       <div class="auth-big-title">Bienvenido<br>de <em>nuevo</em></div>
-      <p>Tu compañero peludo te está esperando. Inicia sesión para continuar tu proceso de adopción.</p>
+      <p>Tu compañero te está esperando. Inicia sesión para continuar tu proceso de adopción.</p>
       <div class="auth-dots">
         <span></span><span></span><span></span>
       </div>
